@@ -201,11 +201,15 @@ Upon using this project, cite any relevant publications listed below:
 ### Neural Probabilistic Circuit (NPC)
 
 ```
-@article{chen2025neural,
+@article{chen2026neural,
   title={Neural probabilistic circuits: Enabling compositional and interpretable predictions through logical reasoning},
   author={Chen, Weixin and Yu, Simon and Shao, Huajie and Sha, Lui and Zhao, Han},
-  journal={arXiv preprint arXiv:2501.07021},
-  year={2025}
+  journal={Machine Learning},
+  volume={115},
+  number={9},
+  pages={207},
+  year={2026},
+  publisher={Springer}
 }
 ```
 
