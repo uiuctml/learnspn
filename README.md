@@ -221,7 +221,25 @@ Upon using this project, cite any relevant publications listed below:
 }
 ```
 
+```
+@article{yu2025visat,
+  title={VISAT: Benchmarking Adversarial and Distribution Shift Robustness in Traffic Sign Recognition with Visual Attributes},
+  author={Yu, Simon and Yu, Peilin and Zheng, Hongbo and Shao, Huajie and Zhao, Han and Sha, Lui},
+  journal={arXiv preprint arXiv:2510.26833},
+  year={2025}
+}
+```
+
 ### LearnSPN
+
+```
+@article{poon2012sum,
+  title={Sum-product networks: A new deep architecture},
+  author={Poon, Hoifung and Domingos, Pedro},
+  journal={arXiv preprint arXiv:1202.3732},
+  year={2012}
+}
+```
 
 ```
 @inproceedings{gens2013learning,
