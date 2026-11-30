@@ -49,7 +49,9 @@ This project requires the following system packages:
 Ubuntu:
 
 ```bash
-apt install openjdk-17-jdk python3.10 python3-venv
+add-apt-repository ppa:deadsnakes/ppa
+apt update
+apt install openjdk-17-jdk python3.10-full python3-venv
 ```
 
 Arch Linux:
