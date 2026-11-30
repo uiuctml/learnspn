@@ -7,6 +7,7 @@
 1. [Project Prerequisites](#project-prerequisites)
 1. [Data-Driven Approach](#data-driven-approach)
 1. [Knowledge-Injected Approach](#knowledge-injected-approach)
+1. [Random Structure Approach](#random-structure-approach)
 1. [Original Project](#original-project)
 1. [Publications](#publications)
 1. [Acknowledgements](#acknowledgements)
@@ -17,9 +18,10 @@
 
 This codebase implements LearnSPN, a structure learning algorithm for Sum-Product Networks (SPNs), better known as Probabilistic Circuits (PCs). The project was initially created and licensed by Robert Gens and Pedro Domingos, with further details provided in their [paper](https://proceedings.mlr.press/v28/gens13.html).
 
-The codebase has been extended and adapted for the Neural Probabilistic Circuit (NPC) project to construct and generate PCs in two ways:
+The codebase has been extended and adapted for the Neural Probabilistic Circuit (NPC) project to construct and generate PCs in three ways:
 - **Data-Driven Approach:** Uses the LearnSPN algorithm to automatically learn circuit structures from data. The project has been modified to output structures in a standardized format compatible with the NPC pipeline.
 - **Knowledge-Injected Approach:** Supports manually defined circuit structures that encode human domain knowledge directly, enabling explicit logical reasoning within the NPC framework.
+- **Random Structure Approach:** Uses the RAT-SPN algorithm implemented in [this repository](https://github.com/zecevic-matej/iSPN) to generate random region graphs populated with sum and product nodes as a comparative baseline to the first two approaches.
 
 Originally designed to handle only binary distributions, the implementation has been modified to support one-hot categorical distributions. Together, these capabilities make this codebase the foundation for generating the PCs used throughout the NPC project.
 
@@ -124,6 +126,19 @@ cd npc/learnspn/scripts/manual
 
 The constructed PC is stored as `npc/learnspn/outputs/manual/<dataset prefix>.spn.txt`.
 
+## Random Structure Approach
+
+Start by reviewing `npc/learnspn/scripts/rand/rand.py` and ensure all relevant parameters within the script are set to the desired values.
+
+Then, the random PC is constructed as follows:
+
+```bash
+cd npc/learnspn/scripts/rand
+./rand.py
+```
+
+The constructed PC is stored as `npc/learnspn/outputs/rand/<dataset prefix>.spn.txt`.
+
 ## Original Project
 
 The following README was authored by the creators of the original project, Robert Gens and Pedro Domingos. The original instructions are included for reference only and may no longer apply to the latest version of the project.
@@ -220,6 +235,17 @@ Upon using this project, cite any relevant publications listed below:
   title={Neural Probabilistic Circuits: An Overview},
   author={Chen, Weixin and Yu, Simon and Shao, Huajie and Sha, Lui and Zhao, Han},
   booktitle={Eighth Workshop on Tractable Probabilistic Modeling}
+}
+```
+
+```
+@article{zevcevic2021interventional,
+  title={Interventional sum-product networks: Causal inference with tractable probabilistic models},
+  author={Ze{\v{c}}evi{\'c}, Matej and Dhami, Devendra and Karanam, Athresh and Natarajan, Sriraam and Kersting, Kristian},
+  journal={Advances in neural information processing systems},
+  volume={34},
+  pages={15019--15031},
+  year={2021}
 }
 ```
 
