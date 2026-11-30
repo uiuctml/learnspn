@@ -221,15 +221,6 @@ Upon using this project, cite any relevant publications listed below:
 }
 ```
 
-```
-@article{yu2025visat,
-  title={VISAT: Benchmarking Adversarial and Distribution Shift Robustness in Traffic Sign Recognition with Visual Attributes},
-  author={Yu, Simon and Yu, Peilin and Zheng, Hongbo and Shao, Huajie and Zhao, Han and Sha, Lui},
-  journal={arXiv preprint arXiv:2510.26833},
-  year={2025}
-}
-```
-
 ### LearnSPN
 
 ```
